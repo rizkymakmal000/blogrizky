@@ -1,0 +1,31 @@
+<svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+  <rect width="800" height="460" fill="#e9fbf4"/>
+  <!-- phone 1: daftar -->
+  <g transform="translate(110,30)">
+    <rect width="230" height="400" rx="28" fill="#12163f"/>
+    <rect x="12" y="24" width="206" height="352" rx="14" fill="#fff"/>
+    <rect x="12" y="24" width="206" height="46" rx="14" fill="#3ddbb0"/>
+    <text x="115" y="53" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Catatan Kuliah</text>
+    <g font-size="13" fill="#1b1f3a">
+      <rect x="26" y="86" width="178" height="52" rx="8" fill="#eaf0ff"/><text x="38" y="108" font-weight="700">Tugas HTML</text><text x="38" y="127" fill="#6b739b">Kumpul Senin</text>
+      <rect x="26" y="148" width="178" height="52" rx="8" fill="#eaf0ff"/><text x="38" y="170" font-weight="700">Belajar SQL</text><text x="38" y="189" fill="#6b739b">Buat tabel mahasiswa</text>
+      <rect x="26" y="210" width="178" height="52" rx="8" fill="#eaf0ff"/><text x="38" y="232" font-weight="700">Proyek AR</text><text x="38" y="251" fill="#6b739b">Coba marker</text>
+    </g>
+    <circle cx="180" cy="330" r="24" fill="#ff7ab6"/>
+    <text x="180" y="339" text-anchor="middle" font-size="28" fill="#fff">+</text>
+  </g>
+  <!-- phone 2: tambah -->
+  <g transform="translate(460,30)">
+    <rect width="230" height="400" rx="28" fill="#12163f"/>
+    <rect x="12" y="24" width="206" height="352" rx="14" fill="#fff"/>
+    <rect x="12" y="24" width="206" height="46" rx="14" fill="#3ddbb0"/>
+    <text x="115" y="53" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Tambah Catatan</text>
+    <text x="28" y="100" font-size="12" fill="#6b739b">Judul</text>
+    <rect x="26" y="108" width="178" height="34" rx="6" fill="#fff" stroke="#c9cdea"/>
+    <text x="36" y="130" font-size="13" fill="#1b1f3a">Aplikasi pertamaku</text>
+    <text x="28" y="168" font-size="12" fill="#6b739b">Isi</text>
+    <rect x="26" y="176" width="178" height="100" rx="6" fill="#fff" stroke="#c9cdea"/>
+    <rect x="26" y="300" width="178" height="38" rx="19" fill="#6c8cff"/>
+    <text x="115" y="324" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">SIMPAN</text>
+  </g>
+</svg>

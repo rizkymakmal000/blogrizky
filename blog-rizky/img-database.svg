@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+  <rect width="800" height="420" fill="#fff4f9"/>
+  <!-- tabel mahasiswa -->
+  <g transform="translate(40,60)">
+    <rect width="330" height="40" rx="8" fill="#ff7ab6"/>
+    <text x="165" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">mahasiswa</text>
+    <g font-size="13" fill="#1b1f3a">
+      <rect y="40" width="330" height="32" fill="#fff" stroke="#f0c9dc"/><text x="12" y="61" font-weight="700">id (PK)</text><text x="150" y="61" fill="#6b739b">INT</text>
+      <rect y="72" width="330" height="32" fill="#fff" stroke="#f0c9dc"/><text x="12" y="93" font-weight="700">nama</text><text x="150" y="93" fill="#6b739b">VARCHAR(100)</text>
+      <rect y="104" width="330" height="32" fill="#fff" stroke="#f0c9dc"/><text x="12" y="125" font-weight="700">nim</text><text x="150" y="125" fill="#6b739b">VARCHAR(15)</text>
+      <rect y="136" width="330" height="32" fill="#fff" stroke="#f0c9dc"/><text x="12" y="157" font-weight="700">prodi_id (FK)</text><text x="150" y="157" fill="#6b739b">INT</text>
+    </g>
+  </g>
+  <!-- tabel prodi -->
+  <g transform="translate(450,60)">
+    <rect width="310" height="40" rx="8" fill="#6c8cff"/>
+    <text x="155" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">prodi</text>
+    <g font-size="13" fill="#1b1f3a">
+      <rect y="40" width="310" height="32" fill="#fff" stroke="#c9d3f7"/><text x="12" y="61" font-weight="700">id (PK)</text><text x="140" y="61" fill="#6b739b">INT</text>
+      <rect y="72" width="310" height="32" fill="#fff" stroke="#c9d3f7"/><text x="12" y="93" font-weight="700">nama_prodi</text><text x="140" y="93" fill="#6b739b">VARCHAR(100)</text>
+    </g>
+  </g>
+  <!-- relasi -->
+  <path d="M370 213 C410 213 410 135 450 135" stroke="#3ddbb0" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+  <text x="410" y="190" text-anchor="middle" font-size="12" fill="#2aa688" font-weight="700">1 : N</text>
+  <!-- query -->
+  <g transform="translate(40,270)">
+    <rect width="720" height="110" rx="12" fill="#12163f"/>
+    <text x="20" y="34" font-family="monospace" font-size="14" fill="#ff7ab6">SELECT <tspan fill="#e8eaf6">m.nama, p.nama_prodi</tspan></text>
+    <text x="20" y="58" font-family="monospace" font-size="14" fill="#ff7ab6">FROM <tspan fill="#e8eaf6">mahasiswa m</tspan></text>
+    <text x="20" y="82" font-family="monospace" font-size="14" fill="#ff7ab6">JOIN <tspan fill="#e8eaf6">prodi p ON m.prodi_id = p.id;</tspan></text>
+  </g>
+</svg>

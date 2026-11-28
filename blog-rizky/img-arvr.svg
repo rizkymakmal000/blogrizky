@@ -1,0 +1,31 @@
+<svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141a4a"/><stop offset="1" stop-color="#3b2a6b"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#sky)"/>
+  <!-- grid lantai VR -->
+  <g stroke="#6c8cff" stroke-opacity=".5" stroke-width="1.5">
+    <path d="M0 300H800M0 330H800M0 370H800M0 420H800"/>
+    <path d="M400 270L0 420M400 270L130 420M400 270L265 420M400 270V420M400 270L535 420M400 270L670 420M400 270L800 420"/>
+  </g>
+  <!-- kubus 3D -->
+  <g transform="translate(330,120)">
+    <polygon points="70,0 140,35 70,70 0,35" fill="#ff7ab6"/>
+    <polygon points="0,35 70,70 70,150 0,115" fill="#c0408a"/>
+    <polygon points="140,35 70,70 70,150 140,115" fill="#8a2f68"/>
+  </g>
+  <text x="400" y="290" text-anchor="middle" fill="#fff" font-size="14" opacity=".9">Objek 3D muncul di atas marker</text>
+  <!-- panel AR (kiri) -->
+  <g transform="translate(40,40)">
+    <rect width="190" height="120" rx="12" fill="#12163f" stroke="#3ddbb0" stroke-width="2"/>
+    <rect x="75" y="25" width="40" height="40" fill="#fff"/>
+    <rect x="80" y="30" width="12" height="12"/><rect x="98" y="30" width="12" height="12"/><rect x="80" y="48" width="12" height="12"/>
+    <text x="95" y="95" text-anchor="middle" fill="#3ddbb0" font-size="13" font-weight="700">AR: Scan Marker</text>
+  </g>
+  <!-- headset VR (kanan) -->
+  <g transform="translate(580,50)">
+    <rect width="170" height="80" rx="24" fill="#12163f" stroke="#ffd166" stroke-width="3"/>
+    <circle cx="52" cy="40" r="20" fill="#ffd166" opacity=".85"/><circle cx="118" cy="40" r="20" fill="#ffd166" opacity=".85"/>
+    <text x="85" y="108" text-anchor="middle" fill="#ffd166" font-size="13" font-weight="700">VR: Dunia Virtual</text>
+  </g>
+</svg>

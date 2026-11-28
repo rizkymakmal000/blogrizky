@@ -1,0 +1,35 @@
+<svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1030"/><stop offset="1" stop-color="#2a2160"/></linearGradient>
+  </defs>
+  <rect width="800" height="400" fill="url(#night)"/>
+  <!-- bulan & bintang -->
+  <circle cx="680" cy="70" r="30" fill="#ffd166"/><circle cx="694" cy="62" r="26" fill="#10143a"/>
+  <g fill="#fff" opacity=".7"><circle cx="120" cy="60" r="2"/><circle cx="300" cy="40" r="2"/><circle cx="520" cy="80" r="2"/><circle cx="600" cy="30" r="1.5"/><circle cx="60" cy="140" r="1.5"/></g>
+  <!-- meja -->
+  <rect x="0" y="320" width="800" height="80" fill="#1a1546"/>
+  <rect x="0" y="320" width="800" height="6" fill="#3b2a6b"/>
+  <!-- laptop -->
+  <rect x="230" y="150" width="300" height="170" rx="10" fill="#0a0d26" stroke="#6c8cff" stroke-width="3"/>
+  <rect x="245" y="165" width="270" height="140" rx="4" fill="#10153d"/>
+  <g font-family="monospace" font-size="13">
+    <text x="258" y="190" fill="#ff7ab6">function</text><text x="318" y="190" fill="#e8eaf6"> cariBug() {</text>
+    <text x="270" y="212" fill="#9aa3c7">// kenapa error?</text>
+    <text x="270" y="234" fill="#3ddbb0">console.log("aha!");</text>
+    <text x="258" y="256" fill="#e8eaf6">}</text>
+    <rect x="258" y="270" width="8" height="14" fill="#6c8cff"/>
+  </g>
+  <rect x="200" y="320" width="360" height="10" rx="5" fill="#6c8cff"/>
+  <!-- kopi -->
+  <g transform="translate(590,270)">
+    <rect width="46" height="50" rx="6" fill="#fff"/><path d="M46 12h10a10 10 0 010 24H46" fill="none" stroke="#fff" stroke-width="5"/>
+    <rect y="0" width="46" height="14" rx="6" fill="#8b5a2b"/>
+    <path d="M12 -8c-6-8 6-12 0-20M26 -8c-6-8 6-12 0-20" stroke="#fff" stroke-opacity=".5" stroke-width="3" fill="none"/>
+  </g>
+  <!-- bohlam ide -->
+  <g transform="translate(120,150)">
+    <circle cx="40" cy="40" r="34" fill="#ffd166"/><rect x="28" y="72" width="24" height="14" rx="4" fill="#c9a24a"/>
+    <path d="M30 40l8 10 14-18" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="400" y="372" text-anchor="middle" fill="#9aa3c7" font-size="14">Larut malam, secangkir kopi, dan satu bug yang akhirnya ketemu</text>
+</svg>

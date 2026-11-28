@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dari Tag Pertama hingga Dunia Virtual | Rizky Muhammad Akmal</title>
+  <meta name="description" content="Kisah perjalanan Rizky Muhammad Akmal belajar HTML, aplikasi Android, database, hingga AR/VR.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <a href="index.html" class="active">Perjalanan Belajar</a>
+  <a href="pengalaman.html">Pengalaman Ngoding</a>
+</nav>
+
+<header class="hero">
+  <span class="tag">Cerita Perkuliahan</span>
+  <h1>Dari Tag Pertama hingga Dunia Virtual: Perjalanan Saya Belajar Pemrograman</h1>
+  <p class="byline">Ditulis oleh Rizky Muhammad Akmal &middot; Bacaan sekitar 5 menit</p>
+  <img src="img-hero.svg" alt="Ilustrasi laptop, ponsel, database, dan headset VR">
+</header>
+
+<main>
+
+  <p>Semester awal kuliah selalu punya satu momen yang tidak terlupakan: ketika layar hitam, kursor berkedip, dan dosen berkata, <em>&ldquo;Sekarang, coba buat halaman web pertama kalian.&rdquo;</em> Saya, Rizky Muhammad Akmal, duduk menatap layar dengan campuran semangat dan panik. Saya tidak tahu bahwa beberapa bulan kemudian saya akan membuat aplikasi di ponsel, merancang database, bahkan memegang headset untuk masuk ke dunia virtual.</p>
+
+  <p>Ini cerita tentang empat babak belajar itu. Bukan cerita tentang orang yang langsung jago, tapi tentang orang yang jatuh, bingung, lalu bangkit lagi.</p>
+
+  <!-- BAB 1 -->
+  <section class="chapter" id="html">
+    <div class="num">Babak 1</div>
+    <h2>HTML: Belajar Berbicara dengan Browser</h2>
+    <p>Awalnya saya pikir pemrograman itu rumit dan penuh simbol aneh. Ternyata HTML mengajarkan hal sederhana: browser hanya perlu tahu <strong>apa</strong> isi halaman itu. Judul? Pakai <code>&lt;h1&gt;</code>. Paragraf? <code>&lt;p&gt;</code>. Gambar? <code>&lt;img&gt;</code>.</p>
+
+<pre>&lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+&lt;p&gt;Ini halaman pertama saya.&lt;/p&gt;</pre>
+
+    <p>Saat saya menyimpan file itu dan membukanya di browser, tulisan &ldquo;Halo Dunia!&rdquo; benar-benar muncul. Rasanya seperti sulap, padahal itu hanya dua baris kode. Dari situ saya mulai berani membuat halaman profil lengkap dengan foto, daftar hobi, dan tombol kontak.</p>
+
+    <figure>
+      <img src="img-html.svg" alt="Tampilan halaman profil sederhana buatan HTML">
+      <figcaption>Halaman profil pertama: sederhana, tapi buatan sendiri.</figcaption>
+    </figure>
+
+    <p>Tentu tidak mulus. Pernah satu tag penutup lupa saya tulis, dan seluruh tampilan berantakan. Berjam-jam saya mencari kesalahannya. Dari situ saya belajar bahwa ketelitian itu sama pentingnya dengan kreativitas.</p>
+
+    <div class="lesson"><strong>Pelajaran:</strong> hal besar selalu dimulai dari dua baris kode yang berhasil. Rayakan kemenangan kecil.</div>
+  </section>
+
+  <!-- BAB 2 -->
+  <section class="chapter" id="android">
+    <div class="num">Babak 2</div>
+    <h2>Android: Ketika Kode Pindah ke Genggaman</h2>
+    <p>Kalau HTML membuat saya jatuh cinta, Android membuat saya takjub. Kali ini hasilnya bukan di layar laptop, tapi di ponsel yang saya pegang sendiri. Proyek pertama saya adalah aplikasi catatan kuliah sederhana: ada daftar catatan, tombol tambah, dan formulir untuk menyimpan.</p>
+
+    <p>Saya belajar mengenal <em>layout</em>, <em>activity</em>, tombol, dan cara menghubungkan tampilan dengan logika di belakangnya. Pertama kali tombol &ldquo;Simpan&rdquo; di aplikasi saya bekerja saat dijalankan di emulator, saya tersenyum sendirian di depan laptop.</p>
+
+    <figure>
+      <img src="img-android.svg" alt="Tampilan aplikasi catatan sederhana di Android">
+      <figcaption>Aplikasi catatan sederhana: daftar catatan dan layar tambah catatan.</figcaption>
+    </figure>
+
+    <p>Tentu ada drama: aplikasi yang <em>force close</em> tanpa alasan jelas, emulator yang lambat, dan error yang pesannya panjang sekali. Tapi pelan-pelan saya belajar membaca pesan error, bukan lagi takut padanya. Error ternyata bukan musuh, melainkan petunjuk.</p>
+
+    <div class="lesson"><strong>Pelajaran:</strong> baca pesan error dengan tenang. Sering kali jawabannya ada di baris pertama.</div>
+  </section>
+
+  <!-- BAB 3 -->
+  <section class="chapter" id="database">
+    <div class="num">Babak 3</div>
+    <h2>Database: Rumah bagi Semua Data</h2>
+    <p>Aplikasi catatan saya punya satu kelemahan: begitu ditutup, datanya hilang. Dari situlah saya mengerti mengapa database ada. Data butuh rumah yang rapi dan tahan lama.</p>
+
+    <p>Di kuliah basis data, saya belajar merancang tabel, menentukan <em>primary key</em>, dan menghubungkan satu tabel dengan tabel lain lewat <em>foreign key</em>. Awalnya saya menaruh semua data dalam satu tabel besar yang berantakan. Dosen hanya tersenyum dan berkata, &ldquo;Coba pikirkan: apa yang bisa dipisah?&rdquo; Pertanyaan itu mengubah cara saya berpikir tentang data.</p>
+
+    <figure>
+      <img src="img-database.svg" alt="Diagram relasi tabel mahasiswa dan prodi beserta query SQL">
+      <figcaption>Dua tabel yang saling terhubung dan satu query JOIN.</figcaption>
+    </figure>
+
+<pre>SELECT m.nama, p.nama_prodi
+FROM mahasiswa m
+JOIN prodi p ON m.prodi_id = p.id;</pre>
+
+    <p>Saat query <code>JOIN</code> pertama saya berhasil menampilkan nama mahasiswa beserta program studinya, saya sadar: aplikasi yang bagus bukan hanya soal tampilan, tapi juga soal data yang tertata.</p>
+
+    <div class="lesson"><strong>Pelajaran:</strong> rancang dulu, baru bangun. Database yang rapi menyelamatkan banyak waktu di kemudian hari.</div>
+  </section>
+
+  <!-- BAB 4 -->
+  <section class="chapter" id="arvr">
+    <div class="num">Babak 4</div>
+    <h2>AR/VR: Menembus Batas Layar</h2>
+    <p>Babak terakhir terasa paling seperti fiksi ilmiah. Di materi AR/VR, saya belajar dua dunia yang berbeda. <strong>Augmented Reality</strong> menempelkan objek digital ke dunia nyata, misalnya kubus 3D yang muncul di atas sebuah marker. <strong>Virtual Reality</strong> membawa kita masuk sepenuhnya ke dunia buatan.</p>
+
+    <p>Saya mulai dari dasar: apa itu objek 3D, bagaimana kamera mengenali marker, dan bagaimana sebuah adegan disusun. Ketika untuk pertama kalinya sebuah objek melayang di atas kertas marker di meja saya, saya tertawa sendiri. Rasanya kode benar-benar keluar dari layar.</p>
+
+    <figure>
+      <img src="img-arvr.svg" alt="Ilustrasi AR dengan marker dan objek 3D, serta headset VR">
+      <figcaption>AR menempelkan objek ke dunia nyata, VR membangun dunia baru.</figcaption>
+    </figure>
+
+    <blockquote>Teknologi terbaik adalah yang membuat hal mustahil terasa dekat.</blockquote>
+
+    <p>AR/VR juga membuka mata saya bahwa semua yang saya pelajari sebelumnya tidak terpisah. HTML bisa menjadi pintu masuk ke pengalaman web berbasis 3D, Android bisa menjadi kamera untuk AR, dan database menyimpan data untuk dunia virtual itu.</p>
+
+    <div class="lesson"><strong>Pelajaran:</strong> setiap materi adalah kepingan puzzle. Semakin banyak keping yang terkumpul, semakin jelas gambar besarnya.</div>
+  </section>
+
+  <!-- PENUTUP -->
+  <section class="chapter" id="penutup">
+    <div class="num">Epilog</div>
+    <h2>Perjalanan Ini Belum Selesai</h2>
+    <p>Kalau saya menengok ke belakang, saya melihat perjalanan yang bermula dari <code>&lt;h1&gt;Halo Dunia!&lt;/h1&gt;</code> dan sampai di dunia virtual. Tidak ada satu langkah pun yang sia-sia, termasuk semua error, begadang, dan kebingungan di tengah jalan.</p>
+
+    <p>Untuk siapa pun yang sedang menatap layar kosong dengan rasa ragu: mulailah dari yang kecil, jangan takut salah, dan nikmati prosesnya. Kamu mungkin tidak tahu ke mana ia akan membawamu, tapi percayalah, ia akan membawamu cukup jauh.</p>
+
+    <div class="timeline">
+      <span>HTML</span><span>&rarr;</span><span>Android</span><span>&rarr;</span><span>Database</span><span>&rarr;</span><span>AR/VR</span><span>&rarr;</span><span>Selanjutnya?</span>
+    </div>
+    <p style="text-align:center;margin-top:34px"><a href="pengalaman.html" class="btn">Baca juga: Pengalaman Belajar Ngoding &rarr;</a></p>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2026 Rizky Muhammad Akmal &middot; Dibuat dengan HTML &amp; CSS
+</footer>
+
+</body>
+</html>
